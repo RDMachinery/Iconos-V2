@@ -2,7 +2,7 @@
 
 **Iconic COgnition Neural Observation System: watch a neural machine form pictures of its world, then shut its eye and see what it can bring to mind.**
 
-![ICONOS imagining](screenshot-imagining.png)
+![ICONOS imagining](screenshot-picturing.png)
 
 A small round eye explores a kitchen. Behind it is a sheet of 1,020 simple memory neurons whose state is fed back to itself. While the eye is open, the network's state is made to copy what the eye sees. This is *iconic learning*. Then you shut the eye, and only the feedback is left to keep a thought alive.
 
