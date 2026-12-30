@@ -1,0 +1,33 @@
+ICONOS-V2: THE TWO DOORS. Attempt two of three.
+
+A creature learns that each of two doors leads to a room, and, separately, what food is in each room.
+Apples then make it ill, somewhere else. It has never made either whole journey. Which door does it take?
+
+group                                 tried  ready   berry   apple  nowhere   berry door, with 98.3% range
+Ill from apples                         430    400     304      95        1    76.0% (70.8 to 81.3)
+Ill from mushrooms                      400    400     192     208        0    48.0% (42.0 to 54.0)
+Never ill                               400    400     194     206        0    48.5% (42.5 to 54.8)
+Ill from apples, feedback cut           430    400     177     208       15    44.3% (38.3 to 50.2)
+Ill from apples, real events only       430    400     177     208       15    44.3% (38.3 to 50.2)
+Untrained                               400    400     162     161       77    40.5% (34.8 to 46.5)
+The hand-written planner             takes the berry door 400 times in 400
+
+WHAT THE PICTURES SHOWED, before it went through a door (the labels are ours, not the creature's)
+share of creatures that pictured         berry room   then berries     apple room    then apples   frames
+Ill from apples                                 73%            73%            47%            46%     15.7
+Ill from mushrooms                              43%            43%            47%            47%     11.2
+Never ill                                       43%            42%            48%            48%     11.0
+Ill from apples, feedback cut                    0%             0%             0%             0%     52.2
+Ill from apples, real events only               79%            78%            79%            78%     52.2
+Untrained                                        0%             0%             0%             0%    105.7
+
+THE THREE CONDITIONS, all needed
+1. Berry door more than half the time:            76.0% (70.8 to 81.3)   holds
+2. More often than with the feedback cut:       +31.8  (+24.0 to +39.5)   holds
+3. More often than after mushrooms:             +28.0  (+20.3 to +35.8)   holds
+Also: more often than learning from real events only: +31.8 (+24.0 to +39.5)
+
+PASSED: with all its parts, the creature joined separate memories and acted on them.
+Nothing here shows that the creature is conscious.
+
+Took 12.0 minutes.
