@@ -1,148 +1,62 @@
-# ICONOS-V2
+# ICONOS
 
-> **We put a weightless neural network inside a small creature, with feedback, hesitation and a simple learning rule. It pictured journeys it had never made, and used them to choose. When we cut the feedback, that disappeared. We call this a simple form of imagination. It wasn't programmed in: it emerges when the parts work together. The rules behind it are simple: remember, recall, feed back, hesitate, learn. None of them mentions looking ahead.**
+**Iconic COgnition Neural Observation System: watch a neural machine form pictures of its world, then shut its eye and see what it can bring to mind.**
 
-**If a learning network lives inside a creature, can it begin to imagine?**
+![ICONOS imagining](screenshot-imagining.png)
 
-![The creature picturing a journey it has never made](screenshot-picturing.png)
+A small round eye explores a kitchen. Behind it is a sheet of 1,020 simple memory neurons whose state is fed back to itself. While the eye is open, the network's state is made to copy what the eye sees. This is *iconic learning*. Then you shut the eye, and only the feedback is left to keep a thought alive.
 
-This small creature has a weightless neural network, after the work of Igor Aleksander. It follows ICONOS, which learned to rebuild a kitchen from noise with its eye shut. That was remembering. Here, imagining means something stricter: **joining separate memories into a journey never made, and acting on it.**
-
-**The answer, on the second attempt: yes, in that narrow sense.** With all its parts, the creature pictured a journey it had never made and took the right door 76% of the time. With its feedback cut, it did no better than chance. The first attempt narrowly failed, and it's reported here too.
-
-**The Consciousness Disclaimer.** This program is a simplified implementation of Igor Aleksander's ideas about iconic learning and neural state machines, which were proposed as part of an account of consciousness. It explores what the architecture does. I make no claim that the program is conscious. It tests what the architecture does by running it with and without the feedback.
-
-Aleksander tells of a keen student who wanted to join his project to build a thinking, conscious machine. Igor sighed. That wasn't what he was doing, he said. He was simply identifying the parts that may make up consciousness. That's the spirit of this program too.
+ICONOS is a descendant of Igor Aleksander's Magnus, a neural state machine from the 1990s. It is not a reconstruction, and nothing it does is evidence about how Magnus behaved. It makes no claim to be conscious.
 
 ## Running it
 
-You need Java 17 or later. There is nothing to install.
+You need Java 17 or later. There is nothing to install or build.
 
 ```
-java IconosV2.java               the window
-java IconosV2.java test          the acceptance tests
-java IconosV2.java experiment    the two doors, writes iconos-v2-report-2.txt
-java IconosV2.java experiment --attempt 1    repeats the first attempt
+java Iconos.java               opens the window
+java Iconos.java test          checks that the program does what it says (a minute or two)
+java Iconos.java experiment    runs the experiments and writes a report
 ```
 
-The tests and the experiments take several minutes each. Attempt two took 12 minutes on our machine.
+## Things to try
 
-The window opens on creature 85 at the two doors. Watch the strip along the bottom. **Teal** is what it sees. **Gold** is what it's picturing. It pictures one door, the spotted room and the apple, then loses the thread. It pictures the other door, the striped room and the berry. Then it goes to the berries.
+1. Let it explore, or press **Finish exploring**.
+2. **Shut the eye** with the space bar, then use the **arrow keys**. The dashed orange circle shows where its thoughts are.
+3. Press **Start from noise** and watch a view come clear.
+4. Set **Moves** to *no signal* and watch a clear thought dissolve.
+5. Raise **Damage** to see how many neurons it can lose, then press **Repair**.
+6. Click any dot in "What the network is thinking" to open up that neuron.
+7. **Open picture** and let it explore something of your own.
 
-## The two doors test
+## What you are looking at
 
-1. The creature learns that each of two doors leads to a room.
-2. Separately, it learns what food is in each room: apples in one, berries in the other. **It never makes either whole journey.**
-3. Somewhere else entirely, one apple makes it ill.
-4. It's put back in front of the two doors.
+| Panel | What it shows |
+| --- | --- |
+| The kitchen | Blue: where the eye is. Dashed orange: where its thoughts are |
+| What the eye sees / What the network is thinking | The view, and the network's state. Red dots differ from the closest view it learned |
+| Clarity | How well its state matches any view it has learned |
+| Remembered views | The views and moves it has learned, with a trail of its latest thoughts |
+| Inside one neuron | What one neuron samples, its closest memory, and why it fired |
 
-If it only goes by habit, it has no reason to prefer either door. If it can join its memories together, it should take the door to the berries.
+Anything marked *observer* is worked out by us from outside. **The network is never told where its eye is, and does not know where its thoughts are.**
 
-## What is built in, and what is not
+## How a neuron works
 
-| Built in | Not built in |
-|---|---|
-| An eye of 256 dots, and one number for good or harm | Any map, or any label for a room |
-| Memory neurons that recall what came next last time | Any code that looks ahead or compares futures |
-| Feedback: what is recalled becomes the next thing to recall from | Any instruction to use that feedback before moving |
-| Hesitation: if no move is clearly ahead, the body waits a little | Any rule that doors, rooms and foods are connected |
-| One learning rule, which cannot tell a pictured feeling from a real one | |
+Each neuron samples 32 points of the view and 64 points of the network's last state, chosen at random when the network is made. It stores what it meets, with the answer it should give. Later, it finds the closest thing it has stored and gives that answer. There are no weights. Every neuron decides alone, so a clear picture appears only if they settle on the same one together.
 
-**No single part imagines.** The question is whether imagining appears when the parts are put together, and disappears when one is removed.
+## The question it is built to answer
 
-Learning from remembered experience isn't new. Computer scientists will recognise a relative of Richard Sutton's *Dyna*, from around 1990. What this program adds is Aleksander's kind of network, and the controls.
+**Does it matter that the inner state is a picture?** The experiment compares networks that store pictures with networks that store the same pictures with their dots shuffled, or meaningless codes. It also tests networks with no feedback, networks that learned nothing, and an ordinary lookup table. The predictions were written before any results, and the report says which of them held.
 
-**Who is looking at the pictures?** We are. The creature has only dots that change which move wins. The labels under the pictures are ours too.
+## Known weak points
 
-## What happened in attempt two
-
-400 fresh creatures in each group. The reasons for every change, and our predictions, were written down before it was run. It was run once.
-
-| Group | Took the berry door | 98.3% range |
-|---|---|---|
-| **Ill from apples** | **76.0%** | 70.8 to 81.3 |
-| Ill from mushrooms (behind neither door) | 48.0% | 42.0 to 54.0 |
-| Never ill | 48.5% | 42.5 to 54.8 |
-| Ill from apples, feedback cut | 44.3% | 38.3 to 50.2 |
-| Ill from apples, but learning only from real events | 44.3% | 38.3 to 50.2 |
-| Untrained | 40.5% | 34.8 to 46.5 |
-| *A planner written by hand* | *100%* | |
-
-Creatures that took neither door count against the berry door. That's why the untrained group is below half: 77 of them never left the start room.
-
-**The three conditions, all needed:**
-
-| Condition | Difference | Result |
-|---|---|---|
-| Berry door more than half the time | 76.0% (70.8 to 81.3) | holds |
-| More often than with the feedback cut | +31.8 (+24.0 to +39.5) | holds |
-| More often than after mushrooms | +28.0 (+20.3 to +35.8) | holds |
-
-The ranges are 98.3% rather than the usual 95% because we allowed ourselves three attempts.
-
-### What it did with its pictures
-
-| What it pictured before moving | Creatures | Berry door | Apple door |
-|---|---|---|---|
-| Berries only | 150 | 139 | 11 |
-| Both | 141 | 120 | 20 |
-| Neither | 68 | 32 | 36 |
-| Apples only | 41 | 13 | 28 |
-
-One creature that pictured both took neither door.
-
-- **Choice followed the pictures.** Creatures that pictured neither food split about evenly.
-- **Without feedback there were no pictures, and no preference.**
-- **Pictures alone weren't enough.** The "real events only" group pictured both journeys (78% each) but couldn't learn from them. It chose no better than chance.
-
-This table was made after the result, to look inside it. It wasn't one of the tests.
-
-### What can be said
-
-When the parts were put together, the creature joined separate memories into a journey it had never made, and acted on it. When the feedback was removed, that disappeared. **No single part did it.**
-
-### What still goes wrong
-
-- **About one in four still didn't take the berry door.**
-- **Picturing only the apples usually led it to the apples.** We expected such a creature to be put off. We don't yet know why it wasn't.
-- **We changed four things at once,** so we can't say which of them made the difference.
-
-## What happened in attempt one
-
-It did not pass. There were 200 creatures in each group, and 67.5% took the berry door. Two conditions held. The third didn't: the lead over the mushroom group was +11.0, with a range of **-0.5** to +22.5, so illness of any kind might have explained it.
-
-Looking inside showed two faults:
-
-- **It often moved before it had pictured enough.** Of the 200, 42 pictured neither food and split evenly, 21 to 21.
-- **The illness was missing from its pictures.** It refused real apples, but when it *pictured* eating one, it felt ill in only 8 of 60 practice creatures. One bad meal hadn't replaced the memory of many good ones.
-
-### What was changed, and why
-
-| Change | Reason |
-|---|---|
-| It may pause up to 12 times before a move, not 3 | It moved before it had pictured enough |
-| A strong feeling replaces a wider group of similar memories | Illness was missing from its pictures |
-| A new acceptance test that a pictured apple feels bad | Nothing had been checking for that |
-| 400 creatures in each group, not 200 | The ranges were too wide |
-
-## Mistakes along the way
-
-- **The first design dithered itself to death.** It hesitated so long before each move that it starved.
-- **Two acceptance tests failed at first.** A number that decides when two memories count as the same had been guessed, and was too loose. It was changed from 5 to 2 before the door choice had ever been run.
-- **That correction probably caused the second fault above.** It made the pictures sharper, but stopped the bad apple from replacing the good ones: with the old number, 36 of 60 felt ill, not 8. No test was checking for that. One should have been, and now is.
-
-## What this doesn't show
-
-- It doesn't show that the creature is conscious, or that it isn't.
-- It says nothing about rooms other than these, which were designed for the test.
-- The creature doesn't feel hunger. Its energy is counted for it, but isn't one of its senses.
-- Learning from pictures gave it no advantage in ordinary life in the practice house, when we checked for attempt one.
-- "Imagining" here means exactly what the test measures, and no more.
-
-**We allowed ourselves three attempts and used two.** Both are reported in full: `iconos-v2-report-1.txt` and `iconos-v2-report-2.txt`.
+1. During learning, we make the state match the view. That is the method, not a discovery.
+2. Nearest-match lookup does part of the work, and we gave the neurons that ability.
+3. Where its thoughts "are" is our reading of it.
+4. The eye is moved from outside. ICONOS does not decide where to look.
+5. There is one small, still scene. Another might be easier or harder.
+6. This is not Magnus.
 
 ## Credits
 
-Designed by Mario Gianota. Program written by Claude (Anthropic), to his direction.
-
-After Igor Aleksander's work on weightless neural networks, iconic learning and the MAGNUS machine.
+Designed by Mario Gianota. Requirements, design and program written with Claude (Anthropic). Inspired by Igor Aleksander's Magnus.
