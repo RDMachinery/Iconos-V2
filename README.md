@@ -2,7 +2,7 @@
 
 > **We put a weightless neural network inside a small creature, with feedback, hesitation and a simple learning rule. It pictured journeys it had never made, and used them to choose. When we cut the feedback, that disappeared. We call this a simple form of imagination. It wasn't programmed in: it emerges when the parts work together. The rules behind it are simple: remember, recall, feed back, hesitate, learn. None of them mentions looking ahead.**
 
-**If a learning network lives inside a creature, does it begin to imagine?**
+**If a learning network lives inside a creature, can it begin to imagine?**
 
 ![The creature picturing a journey it has never made](screenshot-picturing.png)
 
