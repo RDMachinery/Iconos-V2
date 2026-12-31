@@ -1,0 +1,33 @@
+ICONOS-V2: TAKING AWAY THE HESITATION. An ablation test, not a new attempt.
+
+creatures: 400 from 95000000
+
+H1 whole creature, up to 12 pauses
+  berry door 77.5% (72.5 to 82.5), nowhere 0
+  pictured the berry journey 71%, the apple journey 45%
+  per creature: 9.32 pauses, 7.32 moves; share of frames that were pauses 0.5603
+
+H2 never hesitates
+  berry door 49.8% (43.8 to 55.8), nowhere 0; whole creature ahead by +27.8 (+20.0 to +35.5)
+  pictured the berry journey 0%, the apple journey 0%
+  per creature: 0.00 pauses, 9.83 moves; share of frames that were pauses 0.0000
+
+H3 up to 1 pause
+  berry door 66.0% (60.5 to 71.8), nowhere 0; whole creature ahead by +11.5 (+3.7 to +18.8)
+  pictured the berry journey 54%, the apple journey 34%
+  per creature: 3.95 pauses, 7.87 moves; share of frames that were pauses 0.3341
+
+H4 up to 3 pauses
+  berry door 71.8% (66.3 to 77.0), nowhere 0; whole creature ahead by +5.8 (-1.5 to +12.8)
+  pictured the berry journey 66%, the apple journey 45%
+  per creature: 6.52 pauses, 7.51 moves; share of frames that were pauses 0.4647
+
+H5 up to 6 pauses
+  berry door 75.3% (69.8 to 80.3), nowhere 0; whole creature ahead by +2.3 (-5.0 to +9.3)
+  pictured the berry journey 68%, the apple journey 44%
+  per creature: 8.62 pauses, 7.43 moves; share of frames that were pauses 0.5373
+
+H6 pauses at random, not when in doubt
+  berry door 75.8% (70.5 to 80.8), nowhere 0; whole creature ahead by +1.8 (-5.2 to +9.0)
+  pictured the berry journey 64%, the apple journey 44%
+  per creature: 7.73 pauses, 7.04 moves; share of frames that were pauses 0.5232

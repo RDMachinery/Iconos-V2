@@ -105,7 +105,7 @@ When the parts were put together, the creature joined separate memories into a j
 
 - **About one in four still didn't take the berry door.**
 - **Picturing only the apples usually led it to the apples.** We expected such a creature to be put off. The next section explains why it wasn't.
-- **We changed four things at once,** so we can't say which of them made the difference.
+- **We changed four things at once,** so we can't say for certain which of them made the difference. The hesitation test below suggests that the longer pauses were not the main one.
 
 ## The apple puzzle, solved
 
@@ -134,6 +134,29 @@ The first row also repeats attempt two's main result, on creatures it had never 
 We haven't changed the creature to fix this. Making it picture eating the apple would mean building in the answer.
 
 To run it: `java IconosV2ApplePuzzle.java`. The results are in `iconos-v2-apple-puzzle.txt`.
+
+## Taking away the hesitation
+
+An ablation test: take a part away and see what is lost. 400 fresh creatures were each tested under every condition. The predictions were written down first.
+
+| Hesitation at the moment of choice | Took the berry door | 98.3% range | Predicted |
+|---|---|---|---|
+| Whole creature: up to 12 pauses when in doubt | 77.5% | 72.5 to 82.5 | 76% |
+| **None** | **49.8%** | 43.8 to 55.8 | half |
+| Up to 1 pause | 66.0% | 60.5 to 71.8 | 58% |
+| Up to 3 pauses | 71.8% | 66.3 to 77.0 | 68% |
+| Up to 6 pauses | 75.3% | 69.8 to 80.3 | 73% |
+| Pauses at random, in doubt or not | 75.8% | 70.5 to 80.8 | **65%** |
+
+- **Without hesitation, the preference disappears.** That was almost bound to happen, because the creature forms pictures only while it pauses. We designed it that way.
+- **Even one pause helps,** and more help further. Beyond three, any gain is too small for this test to be sure of.
+- **We were wrong about doubt.** We expected pauses to work clearly better when they came at moments of doubt. Random pauses did about as well: the whole creature was ahead by 1.8 points, with a range of -5.2 to +9.0. What counted here was having time to picture, not when the time came.
+
+That last result has a limit. In front of two doors it has no reason to choose between, the creature may be in doubt most of the time anyway. A task that mixes easy and hard choices would test doubt better.
+
+**So three parts have now been taken away in turn:** the feedback, the hesitation, and learning from pictures. Each time, the preference for the berries went.
+
+To run it: `java IconosV2Hesitation.java`. The results are in `iconos-v2-hesitation.txt`.
 
 ## What happened in attempt one
 
