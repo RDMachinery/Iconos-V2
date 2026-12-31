@@ -1,0 +1,73 @@
+ICONOS-V2: A LONGER JOURNEY. The creature and settings of attempt two, in rooms it was not designed for.
+
+A creature learns, in three separate steps, that each of two doors leads to a room, that each room leads to another, and what food is there.
+Apples then make it ill, somewhere else. It has never made either whole journey. Which door does it take?
+
+group                                 tried  ready   berry   apple  nowhere   berry door, with 98.3% range
+Ill from apples                         438    400     306      92        2    76.5% (71.5 to 81.5)
+Ill from mushrooms                      400    400     208     192        0    52.0% (46.0 to 58.0)
+Never ill                               400    400     178     222        0    44.5% (38.8 to 50.5)
+Ill from apples, feedback cut           438    400     214     174       12    53.5% (47.8 to 59.5)
+Ill from apples, real events only       438    400     214     174       12    53.5% (47.8 to 59.5)
+Untrained                               400    400     153     164       83    38.3% (32.5 to 44.0)
+The hand-written planner             takes the berry door 400 times in 400
+
+WHAT THE PICTURES SHOWED, before it went through a door (the labels are ours, not the creature's)
+share of creatures that pictured         berry room   then berries     apple room    then apples   frames
+Ill from apples                                 76%            29%            54%            24%     19.2
+Ill from mushrooms                              54%            18%            51%            18%     12.4
+Never ill                                       48%            16%            54%            17%     13.0
+Ill from apples, feedback cut                    0%             0%             0%             0%     45.3
+Ill from apples, real events only               77%            54%            75%            48%     45.3
+Untrained                                        0%             0%             0%             0%    106.1
+
+THE THREE CONDITIONS, all needed
+1. Berry door more than half the time:            76.5% (71.5 to 81.5)   holds
+2. More often than with the feedback cut:       +23.0  (+15.0 to +31.0)   holds
+3. More often than after mushrooms:             +24.5  (+16.5 to +32.3)   holds
+Also: more often than learning from real events only: +23.0 (+15.0 to +31.0)
+
+PASSED: with all its parts, the creature joined separate memories and acted on them.
+Nothing here shows that the creature is conscious.
+
+Took 12.7 minutes.
+
+
+WHAT IT PICTURED, from IconosV2LongerJourneyPictures.java. Run afterwards on the same 400 creatures, ill from apples.
+nearB, farB: the first and far rooms on the berry side. nearA, farA: on the apple side. ? : too blurred for us to name. The groups come first, then the commonest routes.
+
+creatures 400, berry door 306
+  0 felt nothing in pictures                          91: berry door 36, apple door 54, nowhere 1
+  1 only ill                                           6: berry door 3, apple door 3, nowhere 0
+  2b good, no near room recognised                    20: berry door 15, apple door 5, nowhere 0
+  4 good, via berry room, far room not recognised    174: berry door 151, apple door 22, nowhere 1
+  5 good, whole berry journey seen                   109: berry door 101, apple door 8, nowhere 0
+pictured feelings: 595
+  138  GOOD start>nearB>?>berry>other
+  126  GOOD start>nearB>farB>berry>other
+  41  GOOD start>nearB>?>other
+  40  GOOD nearB>farB>berry>other
+  34  GOOD nearB>?>berry>other
+  34  GOOD start>nearB>?
+  15  GOOD start>nearB>?>berry>?
+  14  GOOD ?>berry>other
+  14  GOOD nearB>?
+  12  GOOD nearB>?>other
+  10  GOOD start>nearB>farB>berry>?
+  9  GOOD ?
+  9  GOOD ?>farB>berry>other
+  7  ILL nearA>?>apple>?
+  6  GOOD start>?>berry>other
+  6  GOOD ?>nearB>?>berry>other
+  6  GOOD ?>start>nearB>farB>berry>other
+  5  ILL start>nearA>?
+  5  GOOD start>?>nearB>?>berry>other
+  5  ILL start>nearA>farA>apple>?
+  4  GOOD start>?>other
+  4  ILL nearA>?
+  3  GOOD start>?
+  3  GOOD ?>start>nearB>?>berry>other
+  3  GOOD nearB>?>berry>?
+  3  GOOD ?>other>?
+  3  GOOD ?>other
+  3  GOOD start>?>nearB>?

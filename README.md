@@ -19,10 +19,11 @@ Aleksander tells of a keen student who wanted to join his project to build a thi
 - [Running it](#running-it)
 - [The two doors test](#the-two-doors-test)
 - [What is built in, and what is not](#what-is-built-in-and-what-is-not)
+- [What happened in attempt one](#what-happened-in-attempt-one)
 - [What happened in attempt two](#what-happened-in-attempt-two)
 - [The apple puzzle, solved](#the-apple-puzzle-solved)
 - [Taking away the hesitation](#taking-away-the-hesitation)
-- [What happened in attempt one](#what-happened-in-attempt-one)
+- [A longer journey](#a-longer-journey)
 - [Earlier work](#earlier-work)
 - [Mistakes along the way](#mistakes-along-the-way)
 - [What this doesn't show](#what-this-doesnt-show)
@@ -46,8 +47,10 @@ The window opens on creature 85 at the two doors. Watch the strip along the bott
 
 ## The two doors test
 
-1. The creature learns that each of two doors leads to a room.
-2. Separately, it learns what food is in each room: apples in one, berries in the other. **It never makes either whole journey.**
+The creature first grows up on its own in a practice house. Then:
+
+1. It is led through each of two doors, and learns that each leads to a room.
+2. Separately, it is led to the food in each room, and learns what is there: apples in one, berries in the other. **It never makes either whole journey.**
 3. Somewhere else entirely, one apple makes it ill.
 4. It's put back in front of the two doors.
 
@@ -68,6 +71,32 @@ If it only goes by habit, it has no reason to prefer either door. If it can join
 None of these parts is new, and neither is putting a weightless network in charge of a creature that rehearses its moves. See *Earlier work* below.
 
 **Who is looking at the pictures?** We are. The creature has only dots that change which move wins. The labels under the pictures are ours too.
+
+## What happened in attempt one
+
+It did not pass, though it came close. Creatures made ill by apples were compared with others whose feedback was cut just before the choice, and with others made ill by mushrooms, which lie behind neither door. There were 200 in each group, and three conditions all had to hold:
+
+| Condition | Result | 98.3% range | |
+|---|---|---|---|
+| Berry door more than half the time | 67.5% | 59.5 to 75.5 | holds |
+| More often than with the feedback cut | +17.5 | +6.0 to +29.0 | holds |
+| More often than after mushrooms | +11.0 | **-0.5** to +22.5 | **does not hold** |
+
+Because the third didn't hold, illness of any kind might have explained the result. The ranges are 98.3% rather than the usual 95% because we allowed ourselves three attempts.
+
+Looking inside showed two faults:
+
+- **It often moved before it had pictured enough.** Of the 200, 42 pictured neither food and split evenly, 21 to 21.
+- **The illness was missing from its pictures.** It refused real apples, but when it *pictured* eating one, it felt ill in only 8 of 60 practice creatures. One bad meal hadn't replaced the memory of many good ones.
+
+### What was changed, and why
+
+| Change | Reason |
+|---|---|
+| It may pause up to 12 times before a move, not 3 | It moved before it had pictured enough |
+| A strong feeling replaces a wider group of similar memories | Illness was missing from its pictures |
+| A new acceptance test that a pictured apple feels bad | Nothing had been checking for that |
+| 400 creatures in each group, not 200 | The ranges were too wide |
 
 ## What happened in attempt two
 
@@ -92,8 +121,6 @@ Creatures that took neither door count against the berry door. That's why the un
 | Berry door more than half the time | 76.0% (70.8 to 81.3) | holds |
 | More often than with the feedback cut | +31.8 (+24.0 to +39.5) | holds |
 | More often than after mushrooms | +28.0 (+20.3 to +35.8) | holds |
-
-The ranges are 98.3% rather than the usual 95% because we allowed ourselves three attempts.
 
 ### What it did with its pictures
 
@@ -173,46 +200,72 @@ That last result has a limit. In front of two doors it has no reason to choose b
 
 To run it: `java IconosV2Hesitation.java`. The results are in `iconos-v2-hesitation.txt`.
 
-## What happened in attempt one
+## A longer journey
 
-It did not pass. There were 200 creatures in each group, and 67.5% took the berry door. Two conditions held. The third didn't: the lead over the mushroom group was +11.0, with a range of **-0.5** to +22.5, so illness of any kind might have explained it.
+Does the result hold in rooms the creature wasn't designed for? We put an extra, empty room behind each door, with the food in the room beyond it. The creature learned each step separately, so it now had to join **three** memories, not two. Its rules and settings weren't touched.
 
-Looking inside showed two faults:
+We ran it once, with 400 fresh creatures in each group. **All three conditions held.**
 
-- **It often moved before it had pictured enough.** Of the 200, 42 pictured neither food and split evenly, 21 to 21.
-- **The illness was missing from its pictures.** It refused real apples, but when it *pictured* eating one, it felt ill in only 8 of 60 practice creatures. One bad meal hadn't replaced the memory of many good ones.
+| Condition | Result | 98.3% range |
+|---|---|---|
+| Berry door more than half the time | 76.5% | 71.5 to 81.5 |
+| More often than with the feedback cut (53.5%) | +23.0 | +15.0 to +31.0 |
+| More often than after mushrooms (52.0%) | +24.5 | +16.5 to +32.3 |
 
-### What was changed, and why
+**Mario predicted this and Claude didn't.** Mario expected it to work, because the rules may not care how many memories are being joined. Claude expected about 60%.
 
-| Change | Reason |
-|---|---|
-| It may pause up to 12 times before a move, not 3 | It moved before it had pictured enough |
-| A strong feeling replaces a wider group of similar memories | Illness was missing from its pictures |
-| A new acceptance test that a pictured apple feels bad | Nothing had been checking for that |
-| 400 creatures in each group, not 200 | The ranges were too wide |
+**A figure that needed explaining.** Only 29% clearly pictured the whole journey: first room, far room, berries. So what were the others using? We wrote down every route the 400 creatures pictured:
+
+- **303 pictured feeling something good before they chose.** For 283 of them we could recognise the first room on the way, and it was always the berry side, never the apple side. Of those 283, 252 took the berry door.
+- **The far room was often blurred.** In 174 of them, there were pictures on the way that we couldn't match to any real view. The creature still arrived at the good feeling.
+- **91 pictured no feeling at all,** and showed no preference for the berries: 36 took the berry door and 54 the apple door.
+
+So the pictures were doing the work, but many were rougher than a clear picture of each room in turn.
+
+**One acceptance test failed, and we went ahead knowing it.** At least 95 in 100 practice creatures were meant to pass the food check, and 92 did. A larger check of 1,000 found that 95 is simply this creature's usual rate in attempt two's rooms, so the bar was badly set. In the new rooms it was 92.9%. Creatures that fail the food check are set aside before their choice is counted: 38 of the 438 tried here.
+
+To run it: `java IconosV2LongerJourney.java`, and `java IconosV2LongerJourneyPictures.java` for the routes. Both sets of results are in `iconos-v2-longer-journey.txt`.
 
 ## Earlier work
 
-- **Murray Shanahan (2006)** is the closest. He controlled a simulated robot with weightless neurons that rehearsed actions before making them, with emotion steering the choice. There the rehearsal loop was designed for the job, and a script supplied what the network knew. Here the creature learns by living, and nothing in the code tells it to look ahead.
+### Murray Shanahan's architecture
+
+The closest earlier work is Murray Shanahan's cognitive architecture of 2006. ICONOS-V2 uses the same core ingredients: weightless neurons, rehearsal through feedback, and choice driven by feeling. We found his paper after our experiment, but in hindsight this program can be seen as a minimalist descendant of his.
+
+| | Shanahan (2006) | ICONOS-V2 |
+|---|---|---|
+| Neurons | Weightless, almost 40,000 | Weightless, 528 |
+| Rehearsal | A loop designed for the job | Feedback and hesitation. Nothing tells it to look ahead |
+| Global workspace | Central to the design | None |
+| What it knows | Supplied by a training script | Learned from its own experience, some of it guided |
+| Evidence | A typical run, described in detail | Ablation tests on 400 creatures in each group, with predictions written down in advance |
+
+So this program asks how much of that ability can emerge from feedback, hesitation and one simple learning rule. It doesn't show that the rest of his design is unnecessary: his system set out to do more, including rough approximations, as he is careful to call them, to consciousness and emotion.
+
+### Others
+
 - **Tolman and Gleitman (1949)** ran the test this one resembles. Rats found equal food at both ends of a maze and were then shocked in one end-box, away from the maze. Back in the maze, 22 of 25 avoided that side. Our creature, unlike the rats, never makes either whole journey first.
 - **Richard Sutton's *Dyna* (1990)** learns from recalled experience as if it were real. Our learning rule is a relative.
 - **Gershman, Markman and Otto (2014)** taught people the steps of a task separately, then changed what one was worth. A Dyna model accounted for how they chose.
 - **Billing and colleagues (2016)** had a robot join separate demonstrations into a route it had never been shown.
 - **Jensen, Hennequin and Mattar (2024)** trained a network that learns for itself when to stop and think.
 
-**What we think this program adds** is the combination: a weightless network that learns by living, pictures journeys without being told to, uses them to choose, and stops when the feedback is cut. We found no earlier paper that does all of that. Our search was short, so if you know of one, please tell us.
+### What we think this program adds
+
+It is the combination: a weightless network that learns from its own experience, some of it guided, pictures journeys without being told to, uses them to choose, and loses that ability when the feedback is cut. We found no earlier paper that does all of that. Our search was short, so if you know of one, please tell us.
 
 ## Mistakes along the way
 
 - **We searched for earlier work after the experiment, not before.** That's how we came to find Shanahan's paper late.
 - **The first design dithered itself to death.** It hesitated so long before each move that it starved.
 - **Two acceptance tests failed at first.** A number that decides when two memories count as the same had been guessed, and was too loose. It was changed from 5 to 2 before the door choice had ever been run.
-- **That correction probably caused the second fault above.** It made the pictures sharper, but stopped the bad apple from replacing the good ones: with the old number, 36 of 60 felt ill, not 8. No test was checking for that. One should have been, and now is.
+- **That correction probably caused the second fault found in attempt one.** It made the pictures sharper, but stopped the bad apple from replacing the good ones: with the old number, 36 of 60 felt ill, not 8. No test was checking for that. One should have been, and now is.
+- **We set one acceptance test's bar at the creature's usual rate.** The food check needed 95 in 100, which a sample of 100 will often miss by luck. Attempt two passed it with 97. The longer journey failed it with 92.
 
 ## What this doesn't show
 
 - It doesn't show that the creature is conscious, or that it isn't.
-- It says nothing about rooms other than these, which were designed for the test.
+- We've tried two layouts of rooms, both built for this kind of test. It says nothing about others.
 - The creature doesn't feel hunger. Its energy is counted for it, but isn't one of its senses.
 - Learning from pictures gave it no advantage in ordinary life in the practice house, when we checked for attempt one.
 - "Imagining" here means exactly what the test measures, and no more.
