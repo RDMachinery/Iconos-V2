@@ -1,0 +1,58 @@
+ICONOS-V2: THE APPLE PUZZLE. A diagnosis, not a new attempt.
+
+creatures: 400 from 94000000
+
+D1 nothing changed
+  berry door 75.5% (70.3 to 80.5)
+  held an apple close to: 212; then felt ill: 19 of 212 (9%), felt good: 0 of 212 (0%)
+  held a berry close to: 298; then felt good: 297 of 298 (100%), felt ill: 0 of 298 (0%)
+  took the door it last pictured: 286 of 337 (85%)
+    pictured neither       berry door 30, apple door 34, nowhere 0
+    pictured berries only  berry door 128, apple door 6, nowhere 0
+    pictured apples only   berry door 12, apple door 34, nowhere 0
+    pictured both          berry door 132, apple door 24, nowhere 0
+    apples only: never felt ill -> berry 10, apple 34;  felt ill -> berry 2, apple 0
+
+D2 pictured apple: made to eat
+  berry door 88.5% (84.5 to 92.3); change from D1 +13.0 (+6.5 to +19.3)
+  held an apple close to: 212; then felt ill: 203 of 212 (96%), felt good: 0 of 212 (0%)
+  held a berry close to: 312; then felt good: 311 of 312 (100%), felt ill: 0 of 312 (0%)
+  took the door it last pictured: 299 of 330 (91%)
+    pictured neither       berry door 32, apple door 33, nowhere 0
+    pictured berries only  berry door 132, apple door 5, nowhere 0
+    pictured apples only   berry door 21, apple door 2, nowhere 5
+    pictured both          berry door 169, apple door 0, nowhere 1
+    apples only: never felt ill -> berry 3, apple 2;  felt ill -> berry 18, apple 0
+
+D3 pictured apple: made to turn left
+  berry door 76.0% (70.8 to 81.0); change from D1 +0.5 (-7.0 to +7.8)
+  held an apple close to: 212; then felt ill: 18 of 212 (8%), felt good: 0 of 212 (0%)
+  held a berry close to: 300; then felt good: 299 of 300 (100%), felt ill: 0 of 300 (0%)
+  took the door it last pictured: 277 of 337 (82%)
+    pictured neither       berry door 30, apple door 34, nowhere 0
+    pictured berries only  berry door 130, apple door 6, nowhere 0
+    pictured apples only   berry door 18, apple door 30, nowhere 0
+    pictured both          berry door 126, apple door 26, nowhere 0
+    apples only: never felt ill -> berry 17, apple 30;  felt ill -> berry 1, apple 0
+
+D4 pictured berry: made to turn left
+  berry door 58.0% (52.0 to 64.0); change from D1 -17.5 (-25.2 to -9.8)
+  held an apple close to: 279; then felt ill: 27 of 279 (10%), felt good: 0 of 279 (0%)
+  held a berry close to: 298; then felt good: 33 of 298 (11%), felt ill: 0 of 298 (0%)
+  took the door it last pictured: 258 of 335 (77%)
+    pictured neither       berry door 27, apple door 30, nowhere 0
+    pictured berries only  berry door 59, apple door 9, nowhere 0
+    pictured apples only   berry door 13, apple door 34, nowhere 0
+    pictured both          berry door 133, apple door 87, nowhere 8
+    apples only: never felt ill -> berry 11, apple 34;  felt ill -> berry 2, apple 0
+
+D5 cannot learn from pictures
+  berry door 51.2% (45.3 to 57.0); change from D1 -24.3 (-32.3 to -16.5)
+  held an apple close to: 316; then felt ill: 39 of 316 (12%), felt good: 0 of 316 (0%)
+  held a berry close to: 316; then felt good: 315 of 316 (100%), felt ill: 0 of 316 (0%)
+  took the door it last pictured: 252 of 335 (75%)
+    pictured neither       berry door 23, apple door 25, nowhere 0
+    pictured berries only  berry door 36, apple door 7, nowhere 0
+    pictured apples only   berry door 10, apple door 31, nowhere 0
+    pictured both          berry door 136, apple door 115, nowhere 17
+    apples only: never felt ill -> berry 10, apple 28;  felt ill -> berry 0, apple 3

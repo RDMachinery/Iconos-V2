@@ -104,8 +104,36 @@ When the parts were put together, the creature joined separate memories into a j
 ### What still goes wrong
 
 - **About one in four still didn't take the berry door.**
-- **Picturing only the apples usually led it to the apples.** We expected such a creature to be put off. We don't yet know why it wasn't.
+- **Picturing only the apples usually led it to the apples.** We expected such a creature to be put off. The next section explains why it wasn't.
 - **We changed four things at once,** so we can't say which of them made the difference.
+
+## The apple puzzle, solved
+
+In attempt two, 41 creatures pictured only the apples, and 28 of them went there. Why weren't they put off?
+
+**Because it won't eat a bad apple, even in its imagination.** It chooses pictured moves the same way as real ones. After its illness it refuses apples, so it refuses them in its pictures too. It never pictures feeling ill, and nothing marks that door as bad.
+
+We wrote that down first, then tested it on 400 fresh creatures by reaching in and changing one pictured move:
+
+| What we did | Took the berry door | 98.3% range |
+|---|---|---|
+| Nothing | 75.5% | 70.3 to 80.5 |
+| Made it picture eating the apple | **88.5%** | 84.5 to 92.3 |
+| Made it picture turning away instead (a check on the interference) | 76.0% | 70.8 to 81.0 |
+| Stopped it picturing eating the berry | **58.0%** | 52.0 to 64.0 |
+
+- **Left alone, it rarely pictured the illness:** 19 of the 212 that held a picture of an apple close to. Of the 298 that held one of a berry, 297 pictured feeling good.
+- **Made to picture eating the apple, it was put off.** Of those that pictured only the apples, 21 then took the berry door and 2 the apple door. Left alone, it was 12 and 34.
+- **So it isn't avoiding the apples. It's drawn to the berries,** because only the berries still have something good behind them.
+- **Why the apples and not half and half?** A creature tends to walk through the door it last pictured, even when it can't learn from its pictures (75%). One leaning produces both.
+
+One prediction was a little off: without the pictured berry meal we expected about half, and got 58%.
+
+The first row also repeats attempt two's main result, on creatures it had never used: 75.5%, against 76.0%.
+
+We haven't changed the creature to fix this. Making it picture eating the apple would mean building in the answer.
+
+To run it: `java IconosV2ApplePuzzle.java`. The results are in `iconos-v2-apple-puzzle.txt`.
 
 ## What happened in attempt one
 
