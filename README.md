@@ -14,6 +14,21 @@ This small creature has a weightless neural network, after the work of Igor Alek
 
 Aleksander tells of a keen student who wanted to join his project to build a thinking, conscious machine. Igor sighed. That wasn't what he was doing, he said. He was simply identifying the parts that may make up consciousness. That's the spirit of this program too.
 
+## Contents
+
+- [Running it](#running-it)
+- [The two doors test](#the-two-doors-test)
+- [What is built in, and what is not](#what-is-built-in-and-what-is-not)
+- [What happened in attempt two](#what-happened-in-attempt-two)
+- [The apple puzzle, solved](#the-apple-puzzle-solved)
+- [Taking away the hesitation](#taking-away-the-hesitation)
+- [What happened in attempt one](#what-happened-in-attempt-one)
+- [Earlier work](#earlier-work)
+- [Mistakes along the way](#mistakes-along-the-way)
+- [What this doesn't show](#what-this-doesnt-show)
+- [References](#references)
+- [Credits](#credits)
+
 ## Running it
 
 You need Java 17 or later. There is nothing to install.
