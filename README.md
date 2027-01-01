@@ -2,7 +2,7 @@
 
 > **We put a weightless neural network inside a small creature, with feedback, hesitation and a simple learning rule. It pictured journeys it had never made, and used them to choose. When we cut the feedback, that disappeared. We call this a simple form of imagination. It wasn't programmed in: it emerges when the parts work together. The rules behind it are simple: remember, recall, feed back, hesitate, learn. None of them mentions looking ahead.**
 
-**If a learning network lives inside a creature, can it begin to imagine?**
+**If a learning network lives inside a creature, does it begin to imagine?**
 
 ![The creature picturing a journey it has never made](screenshot-picturing.png)
 
@@ -228,9 +228,15 @@ To run it: `java IconosV2LongerJourney.java`, and `java IconosV2LongerJourneyPic
 
 ## Earlier work
 
+### Aleksander's own models
+
+The idea that a weightless network with feedback can imagine is his, not ours. In 2007 he and Helen Morton described a toy simulation in which a small window moves along a row of letters that it has learned. Started from noise, with no input, it finds a place it knows and goes on exploring from there. Its imagined moves are chosen at random and nothing rewards them, and the paper calls the work a feasibility study.
+
+What we add is a purpose and a test. Our creature pictures before it chooses, its choice depends on what a food is worth to it now, and we took the parts away one at a time and counted what was lost. We see this as putting one of his ideas to the test, not as replacing it. We have read only some of his papers, and none of his books for this.
+
 ### Murray Shanahan's architecture
 
-The closest earlier work is Murray Shanahan's cognitive architecture of 2006. ICONOS-V2 uses the same core ingredients: weightless neurons, rehearsal through feedback, and choice driven by feeling. We found his paper after our experiment, but in hindsight this program can be seen as a minimalist descendant of his.
+The closest earlier work in design is Murray Shanahan's cognitive architecture of 2006. ICONOS-V2 uses the same core ingredients: weightless neurons, rehearsal through feedback, and choice driven by feeling. We found his paper after our experiment, but in hindsight this program can be seen as a minimalist relative of his.
 
 | | Shanahan (2006) | ICONOS-V2 |
 |---|---|---|
@@ -245,8 +251,10 @@ So this program asks how much of that ability can emerge from feedback, hesitati
 ### Others
 
 - **Tolman and Gleitman (1949)** ran the test this one resembles. Rats found equal food at both ends of a maze and were then shocked in one end-box, away from the maze. Back in the maze, 22 of 25 avoided that side. Our creature, unlike the rats, never makes either whole journey first.
+- **Germund Hesslow (2002)** argued that thinking is simulated action and perception. Our creature's pausing and picturing is a small case of that idea.
 - **Richard Sutton's *Dyna* (1990)** learns from recalled experience as if it were real. Our learning rule is a relative.
 - **Gershman, Markman and Otto (2014)** taught people the steps of a task separately, then changed what one was worth. A Dyna model accounted for how they chose.
+- **Schmajuk and Thieme (1992)** modelled how rats learn mazes, with a neural network that made fast predictions of where each path would lead.
 - **Billing and colleagues (2016)** had a robot join separate demonstrations into a route it had never been shown.
 - **Jensen, Hennequin and Mattar (2024)** trained a network that learns for itself when to stop and think.
 
@@ -257,6 +265,7 @@ It is the combination: a weightless network that learns from its own experience,
 ## Mistakes along the way
 
 - **We searched for earlier work after the experiment, not before.** That's how we came to find Shanahan's paper late.
+- **We gave Aleksander too little credit at first.** An earlier version of this page didn't mention his 2007 simulation. Corrected on 1 January 2027.
 - **The first design dithered itself to death.** It hesitated so long before each move that it starved.
 - **Two acceptance tests failed at first.** A number that decides when two memories count as the same had been guessed, and was too loose. It was changed from 5 to 2 before the door choice had ever been run.
 - **That correction probably caused the second fault found in attempt one.** It made the pictures sharper, but stopped the bad apple from replacing the good ones: with the old number, 36 of 60 felt ill, not 8. No test was checking for that. One should have been, and now is.
@@ -274,9 +283,12 @@ It is the combination: a weightless network that learns from its own experience,
 
 ## References
 
+- Aleksander, I. and Morton, H. (2007). [Axiomatic consciousness theory for visual phenomenology in artificial intelligence](https://cdn.aaai.org/Symposia/Fall/2007/FS-07-01/FS07-01-004.pdf). AAAI Fall Symposium.
 - Billing, E., Svensson, H., Lowe, R. and Ziemke, T. (2016). Finding your way from the bed to the kitchen: reenacting and recombining sensorimotor episodes learned from human demonstration. *Frontiers in Robotics and AI*, 3:9.
 - Gershman, S. J., Markman, A. B. and Otto, A. R. (2014). Retrospective revaluation in sequential decision making: a tale of two systems. *Journal of Experimental Psychology: General*, 143(1), 182-194.
+- Hesslow, G. (2002). [Conscious thought as simulation of behaviour and perception](https://lup.lub.lu.se/record/108622). *Trends in Cognitive Sciences*, 6(6), 242-247.
 - Jensen, K. T., Hennequin, G. and Mattar, M. G. (2024). A recurrent network model of planning explains hippocampal replay and human behavior. *Nature Neuroscience*.
+- Schmajuk, N. A. and Thieme, A. D. (1992). Purposive behavior and cognitive mapping: a neural network model. *Biological Cybernetics*, 67(2), 165-174.
 - Shanahan, M. (2006). [A cognitive architecture that combines internal simulation with a global workspace](https://www.doc.ic.ac.uk/~mpsha/ShanahanConCog06.pdf). *Consciousness and Cognition*, 15, 433-449.
 - Sutton, R. S. (1990). Integrated architectures for learning, planning, and reacting based on approximating dynamic programming. *Proceedings of the Seventh International Conference on Machine Learning*.
 - Tolman, E. C. and Gleitman, H. (1949). Studies in learning and motivation: I. Equal reinforcements in both end-boxes, followed by shock in one end-box. *Journal of Experimental Psychology*, 39(6), 810-819.
