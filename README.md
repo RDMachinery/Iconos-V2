@@ -293,8 +293,4 @@ It is the combination: a weightless network that learns from its own experience,
 - Sutton, R. S. (1990). Integrated architectures for learning, planning, and reacting based on approximating dynamic programming. *Proceedings of the Seventh International Conference on Machine Learning*.
 - Tolman, E. C. and Gleitman, H. (1949). Studies in learning and motivation: I. Equal reinforcements in both end-boxes, followed by shock in one end-box. *Journal of Experimental Psychology*, 39(6), 810-819.
 
-## Credits
 
-Designed by Mario Gianota. Program written by Claude (Anthropic), to his direction.
-
-After Igor Aleksander's work on weightless neural networks, iconic learning and the MAGNUS machine.
