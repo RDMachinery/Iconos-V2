@@ -28,7 +28,7 @@ Aleksander tells of a keen student who wanted to join his project to build a thi
 - [Mistakes along the way](#mistakes-along-the-way)
 - [What this doesn't show](#what-this-doesnt-show)
 - [References](#references)
-- [Credits](#credits)
+
 
 ## Running it
 
